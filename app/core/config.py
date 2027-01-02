@@ -14,6 +14,8 @@ class Settings(BaseSettings):
     COLLECTION_NAME: str = "company_docs"
     DENSE_MODEL: str = "BAAI/bge-small-en-v1.5"
     SPARSE_MODEL: str = "Qdrant/bm25"
+    RERANKER_MODEL: str = "Xenova/ms-marco-MiniLM-L-6-v2"
+    LLM_MODEL: str = "gemini-3.5-flash-lite"
 
     # Chunking Configuration
     CHUNK_SIZE: int = 500
